@@ -1,5 +1,5 @@
 # Adding to dependency manager.
-##Gradle
+## Gradle
 
 ```groovy
 repositories {
