@@ -35,7 +35,7 @@ You'll also want to compile it with your plugin.
 ```groovy
 jar {
     from {
-        configurations.compileLibs.collect { it.isDirectory() ? it : zipTree(it) }
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
     }
 }
 ```
