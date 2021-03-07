@@ -30,7 +30,7 @@ dependencies {
 	</dependency>
 ```
 
-You'll also want to compile it with your plugin.
+# Compiling it with your plugin.
 ## Gradle
 ```groovy
 jar {
@@ -41,3 +41,6 @@ jar {
 ```
 ## Maven
 Sorry, you'll have to figure out that yourself; I don't use maven, I use gradle.
+
+### Lilliputian
+Or you can use [Lilliputian](https://github.com/GoDead/Lilliputian)
